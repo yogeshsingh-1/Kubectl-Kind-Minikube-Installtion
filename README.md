@@ -16,9 +16,8 @@ step 3 -> mv ./kind /usr/local/bin/kind
 
 <!-- Installation of MiniKube -->
 
-step 1 -> [ $(uname -m) = x86_64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.31.0/kind-linux-amd64
+step 1 -> curl -LO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
+sudo install minikube-linux-amd64 /usr/local/bin/minikube && rm minikube-linux-amd64
 
-step 2 -> chmod +x kind
 
-step 3 -> mv ./kind /usr/local/bin/kind
 
